@@ -11,6 +11,7 @@ coverage/
 .vscode/
 tools/
 _swim_tmp.mjs
+.husky/
 
 # Local captures, references, and binary artwork
 shots/
